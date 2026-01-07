@@ -1,0 +1,6 @@
+# 検証ファイル（バイナリファイルは除外）
+verification/*.pdf
+verification/*.png
+
+# macOS
+.DS_Store
